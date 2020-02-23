@@ -3,3 +3,4 @@
 * [MVP List](https://github.com/aracpyon/fortune-app/wiki/MVP-list)
 * [Schema](https://github.com/aracpyon/fortune-app/wiki/Schema)
 * [Work Breakdown](https://github.com/aracpyon/fortune-app/wiki/Group-Members-and-Work-Breakdown)
+* [Idea sketches](https://github.com/aracpyon/fortune-app/wiki/Idea-sketches)
