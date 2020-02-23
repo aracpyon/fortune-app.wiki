@@ -1,1 +1,0 @@
-Welcome to the Functionality and MVP section!
