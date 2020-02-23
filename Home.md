@@ -3,6 +3,7 @@
 * **Team Leader:** Ara Cho
 * **Frontend:** Phong Ngo
 * **Flex:** Jay Higgs
+* Melody
 
 ***
 
