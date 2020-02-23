@@ -1,6 +1,22 @@
+## USER
+
+| COLUMN NAME     | DATATYPE | DETAILS             |
+|-----------------|----------|---------------------|
+| id              | integer  | primary key         |
+| username        | string   | not null, unique    |
+| birth_date      | date     | not null            |
+| zodiac          | integer  |                     |
+| kids            | integer  | not null            |
+| marriage        | integer  | not null            |
+| personality     | integer  | not null            |
+| password_digest | string   | not null, encrypted |
+| session_token   | string   | not null, unique    |
+| created_at      | datetime | not null            |
+| updated_at      | datetime | not null            |
+
 ## FORTUNE
 
-| COLUMN NAME   | DATA TYPE     | DETAILS                   |
+| COLUMN NAME   | DATATYPE      | DETAILS                   |
 | ------------- |:-------------:| :-------------------------|
 | id            | integer       | not null, primary key     |
 | favorability  | string        | not null                  |
