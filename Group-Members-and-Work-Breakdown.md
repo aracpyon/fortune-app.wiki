@@ -1,8 +1,8 @@
 ## Group Members & Work Breakdown
 
-* **Team Leader: Ara Cho**
-* **Frontend: Phong Ngo**
-* **Flex: Jay Higgs**
+* **Team Leader:** Ara Cho
+* **Frontend:** Phong Ngo
+* **Flex:** Jay Higgs
 
 
 ### Feb 22 - Feb 23 (Sat/Sun weekend)
