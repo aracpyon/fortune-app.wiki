@@ -13,11 +13,11 @@
   - User Auth(validations, Model, React) - **Jay**
   - Database for fortune(research for fortune sentences & zodiac percentage) - **Phong**
   - Fortune Model, validations - **Ara**
-  - Functions for Fortune Model - **Phong & Ara **
+  - Functions for Fortune Model - **Phong & Ara**
 
 
 ### 2/25 Day 2 (Tue)
-  - User Auth(validations, Model, React) - ** Jay **
+  - User Auth(validations, Model, React) - **Jay**
   - Fortune React components for Fortune Model - **Phong & Ara**
   - Functions for Fortune Model - **Phong & Ara**
 
