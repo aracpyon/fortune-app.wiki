@@ -1,7 +1,6 @@
 # Fortune Couple 
-**Fortune Couple** is an app that provides a romance percentage and a fortune based on users compatibility. Our fortunes are vague prophecies that are generated based on users profile information. Inspired by fortune cookies.
 
-Fortune Couple is an app inspired by fortune cookies that generates relationship based fortunes. It will calculate the user’s compatibility  with other users using advance romance algorithms based on the user’s unique information, their preferences in vacations, and openness to marriage and kids. 
+**Fortune Couple** is an app inspired by fortune cookies that generates relationship based fortunes. It will calculate the user’s compatibility  with other users using advance romance algorithms based on the user’s unique information, their preferences in vacations, and openness to marriage and kids. 
 
 ### 1. User Auth with Personality questions
  * User Sign up & login & log out
