@@ -1,7 +1,5 @@
 **Fortune Couple** is an app inspired by fortune cookies that generates relationship based fortunes. It will calculate the user’s compatibility with other users using advance romance algorithms based on the user’s unique information, their preferences in vacations, and openness to marriage and kids. 
 
-## Members
-
 * **Team Leader:** Ara Cho
 * **Frontend:** Phong Ngo
 * **Flex:** Jay Higgs
