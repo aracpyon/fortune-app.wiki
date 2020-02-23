@@ -1,57 +1,37 @@
 ## Group Members & Work Breakdown
 
-**Ara Cho**,
-**Phong Ngo**,
-**Robert Romano**,
-**Jay Higgs**,
-**Melody Luo**
+**Team Leader: Ara Cho**
+**Frontend: Phong Ngo**
+**Flex: Jay Higgs**
 
-### February 22 - February 23 (Sat/Sun weekend)
-  - Discuss productivity - **All Team Members**
-  - Build skeleton React site - **Phong**
-  - Read Text Placeholder - **Melody**
-  - Placeholder Placeholder - **Rob**
-  - Begin setting up backend - **Ara**
-  - Write the test methods for actions - **Jay**
 
-### February 24 (Monday)
-  - Build skeleton React site - **Phong**
-  - Read Text Placeholder - **Melody**
-  - Placeholder Placeholder - **Rob**
-  - Begin setting up backend - **Ara**
-  - Write the test methods for actions - **Jay**
+### Feb 22 - Feb 23 (Sat/Sun weekend)
+  - Discuss productivity 
+  - Write up Official Proposal 
+ 
+### Feb 24 (Monday)
+  - User Auth(validations, Model, React) - **Jay**
+  - Database for fortune(research for fortune sentences & zodiac percentage) - **Phong**
+  - Fortune Model, validations - **Ara**
+  - Functions for Fortune Model - **Phong & Ara **
 
-### Day 2
-  - Build skeleton React site - **Phong**
-  - Read Text Placeholder - **Melody**
-  - Placeholder Placeholder - **Rob**
-  - Begin setting up backend - **Ara**
-  - Write the test methods for actions - **Jay**
 
-### Day 3
-  - Build skeleton React site - **Phong**
-  - Read Text Placeholder - **Melody**
-  - Placeholder Placeholder - **Rob**
-  - Begin setting up backend - **Ara**
-  - Write the test methods for actions - **Jay**
+### 2/25 Day 2 (Tue)
+  - User Auth(validations, Model, React) - ** Jay **
+  - Fortune React components for Fortune Model - **Phong & Ara**
+  - Functions for Fortune Model - **Phong & Ara**
 
-### Day 4
-  - Build skeleton React site - **Phong**
-  - Read Text Placeholder - **Melody**
-  - Placeholder Placeholder - **Rob**
-  - Begin setting up backend - **Ara**
-  - Write the test methods for actions - **Jay**
+### 2/26 Day 3 (Wed)
+  - Splash/ User form components/ CSS ** Jay **
+  - Fortune React components for Fortune Model - **Phong & Ara**
+  - CSS / Component design - **Ara**
+ 
+### 2/27 Day 4 (Thu)
+  - Splash/ User form components / CSS ** Jay **
+  - Fortune React components for Fortune Model - **Phong & Ara**
+  - CSS / Component design - **Ara**
+  - Wrapping up together. 
 
-### Day 5
-  - Build skeleton React site - **Phong**
-  - Read Text Placeholder - **Melody**
-  - Placeholder Placeholder - **Rob**
-  - Begin setting up backend - **Ara**
-  - Write the test methods for actions - **Jay**
-
-### Day 6
-  - Build skeleton React site - **Phong**
-  - Read Text Placeholder - **Melody**
-  - Placeholder Placeholder - **Rob**
-  - Begin setting up backend - **Ara**
-  - Write the test methods for actions - **Jay**
+### 2/28 Day 5 (Fri)
+  -Wrapping up
+  - presentation
