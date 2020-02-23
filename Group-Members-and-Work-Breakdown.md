@@ -22,12 +22,12 @@
   - Functions for Fortune Model - **Phong & Ara**
 
 ### 2/26 Day 3 (Wed)
-  - Splash/ User form components/ CSS ** Jay **
+  - Splash/ User form components/ CSS **Jay**
   - Fortune React components for Fortune Model - **Phong & Ara**
   - CSS / Component design - **Ara**
  
 ### 2/27 Day 4 (Thu)
-  - Splash/ User form components / CSS ** Jay **
+  - Splash/ User form components / CSS **Jay**
   - Fortune React components for Fortune Model - **Phong & Ara**
   - CSS / Component design - **Ara**
   - Wrapping up together. 
