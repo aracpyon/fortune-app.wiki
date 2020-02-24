@@ -4,6 +4,7 @@
 |-----------------|----------|---------------------|
 | id              | integer  | primary key         |
 | username        | string   | not null, unique    |
+| email           | string   | not null, unique    |
 | birth_date      | date     | not null            |
 | zodiac          | integer  |                     |
 | kids            | integer  | not null            |
