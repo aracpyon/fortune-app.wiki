@@ -25,3 +25,14 @@
 | updated_at   | datetime | not null              |
 
 favorability is negative, positive, or super positive
+
+## CALCULATIONS
+
+| COLUMN NAME  | DATATYPE | DETAILS               |
+|--------------|----------|-----------------------|
+| id           | integer  | not null, primary key |
+| USER_1       | integer  | not null              |
+| USER_2       | integer  | not null              |
+| FORTUNE_ID   | integer  | not null
+| created_at   | datetime | not null              |
+| updated_at   | datetime | not null              |
