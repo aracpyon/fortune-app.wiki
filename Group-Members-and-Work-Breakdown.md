@@ -2,8 +2,8 @@
 
 * **Team Leader:** Ara Cho
 * **Frontend:** Phong Ngo
+* **Backend:** Melody Luo
 * **Flex:** Jay Higgs
-
 
 ### Feb 22 - Feb 23 (Sat/Sun weekend)
   - Discuss productivity 
@@ -11,7 +11,8 @@
  
 ### Feb 24 (Monday)
   - User Auth(validations, Model, React) - **Jay**
-  - Database for fortune(research for fortune sentences & zodiac percentage) - **Phong**
+  - Database for fortune - **Phong**
+  - research for fortune sentences & zodiac percentage - **Melody**
   - Fortune Model, validations - **Ara**
   - Functions for Fortune Model - **Phong & Ara**
 
