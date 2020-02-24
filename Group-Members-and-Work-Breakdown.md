@@ -19,11 +19,13 @@
 
 ### 2/25 Day 2 (Tue)
   - User Auth(validations, Model, React) - **Jay**
+  - Joins table for Users and Fortunes - **Melody**
   - Fortune React components for Fortune Model - **Phong & Ara**
   - Functions for Fortune Model - **Phong & Ara**
 
 ### 2/26 Day 3 (Wed)
   - Splash/ User form components/ CSS **Jay**
+  - Joins table for Users and Fortunes - **Melody**
   - Fortune React components for Fortune Model - **Phong & Ara**
   - CSS / Component design - **Ara**
  
