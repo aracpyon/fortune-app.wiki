@@ -34,6 +34,7 @@ favorability is negative, positive, or super positive
 | id           | integer  | not null, primary key |
 | USER_1       | integer  | not null              |
 | USER_2       | integer  | not null              |
-| FORTUNE_ID   | integer  | not null
+| FORTUNE_ID   | integer  | not null              |
+| percentage   | integer  | not null              |
 | created_at   | datetime | not null              |
 | updated_at   | datetime | not null              |
