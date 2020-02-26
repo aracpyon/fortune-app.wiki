@@ -14,13 +14,14 @@
   - Database for fortune - **Phong**
   - Research for fortune sentences & zodiac percentage - **Melody**
   - Fortune Model, validations - **Ara**
+  - Joins table for Users and Fortunes - **Melody**
   - Functions for Fortune Model - **Phong & Ara**
 
 
 ### 2/25 Day 2 (Tue)
   - User Auth(validations, Model, React) - **Jay**
-  - Calculations for Fortune Coupling - **Phong & Melody**
   - Joins table for Users and Fortunes - **Melody**
+  - Calculations for Fortune Coupling - **Phong & Melody**
   - Fortune React components for Fortune Model - **Phong & Ara**
   - Functions for Fortune Model - **Phong & Ara**
 
