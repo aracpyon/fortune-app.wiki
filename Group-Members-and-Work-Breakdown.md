@@ -12,25 +12,28 @@
 ### Feb 24 (Monday)
   - User Auth(validations, Model, React) - **Jay**
   - Database for fortune - **Phong**
-  - research for fortune sentences & zodiac percentage - **Melody**
+  - Research for fortune sentences & zodiac percentage - **Melody**
   - Fortune Model, validations - **Ara**
   - Functions for Fortune Model - **Phong & Ara**
 
 
 ### 2/25 Day 2 (Tue)
   - User Auth(validations, Model, React) - **Jay**
+  - Calculations for Fortune Coupling - **Phong & Melody**
   - Joins table for Users and Fortunes - **Melody**
   - Fortune React components for Fortune Model - **Phong & Ara**
   - Functions for Fortune Model - **Phong & Ara**
 
 ### 2/26 Day 3 (Wed)
-  - Splash/ User form components/ CSS **Jay**
-  - Joins table for Users and Fortunes - **Melody**
+  - User form components/ CSS **Jay**
+  - Splash/ CSS- **Melody**
+  - Calculations for Fortune Coupling - **Phong & Melody**
   - Fortune React components for Fortune Model - **Phong & Ara**
   - CSS / Component design - **Ara**
  
 ### 2/27 Day 4 (Thu)
-  - Splash/ User form components / CSS **Jay**
+  - User form components / CSS **Jay**
+  - Splash/ CSS- **Melody**
   - Fortune React components for Fortune Model - **Phong & Ara**
   - CSS / Component design - **Ara**
   - Wrapping up together. 
