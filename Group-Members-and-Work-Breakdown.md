@@ -1,8 +1,8 @@
 ## Group Members & Work Breakdown
 
 * **Team Leader:** Ara Cho
-* **Frontend:** Phong Ngo
-* **Backend:** Melody Luo
+* **Backend:** Phong Ngo
+* **Flex:** Melody Luo
 * **Flex:** Jay Higgs
 
 ### Feb 22 - Feb 23 (Sat/Sun weekend)
