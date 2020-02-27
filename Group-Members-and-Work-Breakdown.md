@@ -41,4 +41,4 @@
 
 ### 2/28 Day 5 (Fri)
   -Wrapping up
-  - presentation
+  -Deploying to Heroku
