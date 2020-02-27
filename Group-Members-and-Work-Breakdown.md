@@ -37,8 +37,7 @@
   - Splash/ CSS- **Melody**
   - Fortune React components for Fortune Model - **Phong & Ara**
   - CSS / Component design - **Ara**
-  - Wrapping up together. 
 
 ### 2/28 Day 5 (Fri)
-  -Wrapping up
-  -Deploying to Heroku
+  - Wrapping up
+  - Deploying to Heroku
