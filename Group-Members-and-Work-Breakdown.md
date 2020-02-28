@@ -34,7 +34,7 @@
  
 ### 2/27 Day 4 (Thu)
   - User form components / CSS **Jay**
-  - Splash/ CSS- **Melody**
+  - Splash/ Navigation Bar/ CSS- **Melody**
   - Fortune React components for Fortune Model - **Phong & Ara**
   - CSS / Component design - **Ara**
 
