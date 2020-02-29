@@ -33,7 +33,7 @@
   - CSS / Component design - **Ara**
  
 ### 2/27 Day 4 (Thu)
-  - User form components / CSS **Jay**
+  - Creators Page / CSS **Jay**
   - Splash/ Navigation Bar/ CSS- **Melody**
   - Fortune React components for Fortune Model - **Phong & Ara**
   - CSS / Component design - **Ara**
@@ -41,3 +41,4 @@
 ### 2/28 Day 5 (Fri)
   - Wrapping up
   - Deploying to Heroku
+  - README **Jay**
